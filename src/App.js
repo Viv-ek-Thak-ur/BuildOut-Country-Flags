@@ -1,5 +1,5 @@
 import FlagCard from "./Components/FlagCard/FlagCard";
-import "./app.css" ;
+import "./App.css" ;
 function App() {
   return (
     <div>
